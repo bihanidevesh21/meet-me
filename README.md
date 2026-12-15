@@ -18,7 +18,7 @@ Outside work, I follow e-sports and keep up with tech.
 | Industrial Trainee | Apollo Global Management | Oct 2023 – Mar 2025 |
 | Article Assistant | B S R & Co. LLP | Mar 2022 – Oct 2023 |
 
-Chartered Accountant, The Institute of Chartered Accountants of India.
+Chartered Accountant, The Institute of Chartered Accountants of India. Qualified November 2024.
 
 ## Contact
 
